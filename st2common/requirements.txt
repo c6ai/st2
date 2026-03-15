@@ -26,7 +26,7 @@ kombu==5.5.2
 lockfile==0.12.2
 mongoengine==0.29.1
 networkx==3.1
-orjson==3.10.15
+orjson==3.11.6
 orquesta@ git+https://github.com/StackStorm/orquesta.git@5ba1467614b2ef8b4709b2ca89e68baa671e8975
 oslo.config==9.6.0
 paramiko==3.5.1
