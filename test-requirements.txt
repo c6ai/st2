@@ -11,7 +11,7 @@ st2flake8>0.1.0
 astroid==3.1.0
 pylint==3.1.1
 pylint-plugin-utils>=0.4
-black==22.3.0
+black==26.3.1
 pre-commit==3.5.0
 bandit==1.7.10
 isort>=4.2.5
@@ -47,6 +47,6 @@ pytest-custom_exit_code
 # zstandard is used for micro benchmarks
 zstandard==0.23.0
 # ujson is used for micro benchmarks
-ujson==5.10.0
+ujson==5.12.0
 # needed by integration tests for coordination
 redis==5.0.8
