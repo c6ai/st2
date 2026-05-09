@@ -10,8 +10,8 @@ amqp==5.3.1
 apscheduler==3.11.0
 chardet==5.2.0
 cffi==1.17.1
-cryptography==43.0.3
-eventlet==0.39.1
+cryptography==46.0.7
+eventlet==0.40.3
 flex==6.14.1
 # Note: installs gitpython==3.1.37 (security fixed) under py3.8 and gitpython==3.1.18 (latest available, vulnerable) under py3.6
 # TODO: Pin to 3.1.37 or higher after dropping python3.6 support
@@ -32,7 +32,7 @@ decorator==5.2.1
 # 202403: Bump oslo.config for py3.10 support.
 oslo.config==9.6.0
 oslo.utils==7.3.0
-paramiko==3.5.1
+paramiko==4.0.0
 passlib==1.7.4
 # 202403: bump to 3.0.43 for py3.10 support
 prompt-toolkit==3.0.50
@@ -51,9 +51,9 @@ pytz==2025.2
 pywinrm==0.5.0
 pyyaml==6.0.2
 redis==5.2.1
-requests==2.32.3
+requests==2.33.0
 # urllib3 is a transitive dep
-urllib3==2.2.3
+urllib3==2.6.3
 retrying==1.3.4
 routes==2.5.1
 semver==3.0.4
@@ -69,12 +69,12 @@ stevedore==5.3.0
 tenacity==9.0.0
 tooz==6.3.0
 # Note: virtualenv embeds wheels for pip, wheel, and setuptools. So pinning virtualenv pins those as well.
-# virtualenv==20.30.0 (<21) has pip==25.0.1 wheel==0.45.1 setuptools==75.3.2
+# virtualenv==20.36.1 (<21) has pip==25.0.1 wheel==0.45.1 setuptools==75.3.2
 # lockfiles/st2.lock has pip==25.0.1 wheel==0.45.1 setuptools==75.3.2
-virtualenv==20.30.0
+virtualenv==20.36.1
 # This setuptools version number is in the Makefile, but CircleCI builds are pulling a version
 # that is incompatible with our logshipper fork.
-setuptools<78
+setuptools<83
 webob==1.8.9
 webtest==3.0.1
 zake==0.2.2
@@ -82,9 +82,9 @@ zake==0.2.2
 bcrypt==4.3.0
 jinja2==3.1.6
 mock==5.2.0
-pytest==7.0.1
+pytest==9.0.3
 psutil==7.0.0
 python-dateutil==2.9.0.post0
 python-statsd==2.1.0
-orjson==3.10.15
+orjson==3.11.6
 zipp==3.20.2
